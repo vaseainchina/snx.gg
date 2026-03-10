@@ -1,0 +1,1 @@
+loadstring(game:HttpGet([[https://raw.githubusercontent.com/vaseainchina/snx.gg/main/API/]] .. game.PlaceId .. [[.luau]]))()
